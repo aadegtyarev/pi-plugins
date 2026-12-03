@@ -10,10 +10,11 @@ const pkg = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8"));
 const expectedExtensions = [
   "./pi-ad-hooks/index.ts",
   "./pi-ad-goal/index.ts",
+  "./pi-ad-compact-tools/index.ts",
   "./node_modules/pi-subagents/bundle/index.js",
 ];
 
-test("Pi package exposes the two first-party extensions, the goal skill, and bundled pi-subagents", () => {
+test("Pi package exposes the three first-party extensions, the goal skill, and bundled pi-subagents", () => {
   assert.deepEqual(pkg.pi?.extensions, expectedExtensions);
   for (const entry of expectedExtensions) assert.equal(existsSync(path.join(root, entry)), true, `${entry} must exist`);
   assert.deepEqual(pkg.pi?.skills, ["./pi-ad-goal/skills/*", "./node_modules/pi-subagents/skills"]);
