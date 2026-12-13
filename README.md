@@ -9,7 +9,12 @@ Three small extensions for [Pi](https://github.com/earendil-works/pi). Everythin
 | [`pi-ad-compact-tools`](pi-ad-compact-tools/README.md) | Draw every built-in tool call as a single line clipped to the terminal width, so long commands stop wrapping across the screen on phones and small panes. |
 | [`pi-subagents`](https://www.npmjs.com/package/pi-subagents) | Third-party extension, installed with this package. Lets Pi hand work to helper agents (workers, reviewers). `pi-ad-goal` knows how to wait for them. |
 
-The two own extensions are independent of each other.
+The three first-party extensions are independent of one another.
+
+## Skills
+
+- `goal-workflow` teaches the model how to work toward a goal with the goal extension.
+- `sdd-project-workflow` guides specification-driven development and lightweight repository setup. Use `/skill:sdd-project-workflow` or let Pi select it from its description.
 
 ## Install
 
@@ -19,7 +24,7 @@ Run:
 pi install git:github.com/aadegtyarev/pi-plugins
 ```
 
-This installs all three extensions, the `goal-workflow` skill that teaches the model how to work toward a goal, and a pinned version of `pi-subagents` with its skills and prompts.
+This installs all three extensions, the `goal-workflow` and `sdd-project-workflow` skills, and a pinned version of `pi-subagents` with its skills and prompts.
 
 If `pi-subagents` is already installed on its own, remove it first, otherwise Pi loads two copies: run `pi list`, find the `npm:pi-subagents@…` entry, and pass that exact source to `pi remove` (for example `pi remove npm:pi-subagents@0.90.0`). The same goes for any separate copy or symlink of the other extensions.
 
