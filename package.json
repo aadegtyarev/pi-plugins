@@ -15,6 +15,7 @@
     ],
     "skills": [
       "./pi-ad-goal/skills/*",
+      "./skills/sdd-project-workflow",
       "./node_modules/pi-subagents/skills"
     ],
     "prompts": [
