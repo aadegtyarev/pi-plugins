@@ -28,7 +28,7 @@
     "docs:check": "python3 .agents/skills/repo-docs/scripts/check_docs.py ."
   },
   "dependencies": {
-    "pi-subagents": "0.90.0"
+    "pi-subagents": "0.91.0"
   },
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",
